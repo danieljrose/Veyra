@@ -102,10 +102,3 @@ FaceTracking/
   with sideways or tilted heads.
 - **Low FPS**: close other camera apps and check that the machine isn't busy;
   detection speed depends mostly on your CPU.
-
-## Ideas for next time
-
-- Swap the Haar cascade for OpenCV's DNN face detector (YuNet), which handles
-  angles, glasses and poor light much better
-- Save a snapshot button
-- Blur or pixelate faces instead of boxing them
