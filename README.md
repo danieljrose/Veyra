@@ -1,4 +1,4 @@
-# Vanta
+# Veyra
 
 **Real-time facial detection and tracking, built with Java and OpenCV.**
 
