@@ -2,7 +2,7 @@
 
 **Real-time facial detection and tracking, built with Java and OpenCV.**
 
-Vanta is a Java-based desktop application that uses computer vision to detect and track faces through a connected webcam. It processes video frames locally, identifies individual faces and maintains stable tracking as they move.
+Veyra is a Java-based desktop application that uses computer vision to detect and track faces through a connected webcam. It processes video frames locally, identifies individual faces and maintains stable tracking as they move.
 
 The project is built around OpenCV and Java 21, with a lightweight desktop interface.
 
@@ -57,7 +57,7 @@ Compile the application:
 mvn clean compile
 ```
 
-Launch Vanta:
+Launch Veyra:
 
 ```bash
 mvn exec:java
@@ -67,7 +67,7 @@ Once the application opens, select **Start Camera** to begin face detection and 
 
 ### Running Tests
 
-Vanta includes automated tests for its detection, tracking, image conversion and camera-processing components.
+Veyra includes automated tests for its detection, tracking, image conversion and camera-processing components.
 
 Run the test suite with:
 
@@ -109,7 +109,7 @@ OpenCV's Haar cascade classifier analyses grayscale video frames to identify pot
 
 ### Face Tracking
 
-Detected faces are matched against previously identified faces. Vanta uses bounding-box overlap and position matching to maintain individual tracking identifiers.
+Detected faces are matched against previously identified faces. Veyra uses bounding-box overlap and position matching to maintain individual tracking identifiers.
 
 Tracking smoothing helps reduce jitter, while confirmation and persistence logic helps prevent temporary detection errors from disrupting the display.
 
