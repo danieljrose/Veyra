@@ -151,7 +151,7 @@ Potential improvements include:
 
 ## Privacy
 
-Vanta is designed around local processing. Webcam frames are processed on the user's machine and are not transmitted to an external server by the application.
+Veyra is designed around local processing. Webcam frames are processed on the user's machine and are not transmitted to an external server by the application.
 
 ## Author
 
